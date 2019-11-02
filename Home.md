@@ -2,7 +2,7 @@ Welcome to the SOPKATHON wiki!
 
 API 명세서
 
-BASE URL : bghgu.tk:8080
+BASE URL : -
 
 * 메인
   * 회원 랭킹
@@ -30,7 +30,7 @@ Content-Type: application/x-www-form-urlencoded
 ```json
 {
     "userIdx": INT,
-    "lng": STRIN,
+    "lng": STRING,
     "lat": STRING,
 }
 ```
