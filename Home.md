@@ -2,7 +2,7 @@ Welcome to the SOPKATHON wiki!
 
 API 명세서
 
-BASE URL : -
+BASE URL : https://12e1b44c.ngrok.io
 
 * 메인
   * 회원 랭킹
