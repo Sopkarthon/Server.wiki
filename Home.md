@@ -31,7 +31,7 @@ Content-Type: application/x-www-form-urlencoded
 {
     "userIdx": INT,
     "lng": STRING,
-    "lat": STRING,
+    "lat": STRING
 }
 ```
 
@@ -39,7 +39,7 @@ Content-Type: application/x-www-form-urlencoded
 {
     "userIdx": 1,
     "lng": "123.5222",
-    "lat": "123.5222",
+    "lat": "123.5222"
 }
 ```
 
